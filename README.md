@@ -1,32 +1,23 @@
 # Medjed — site vitrine
 
-Site statique one-page (HTML/CSS/JS, aucune dépendance) prêt pour **GitHub Pages**.
+Site statique de Medjed (Calvin Lechat, EI), publié sur https://medjed.fr avec GitHub Pages.
+HTML et CSS uniquement, sans JavaScript ni dépendance externe : les polices sont dans `fonts/`.
 
-## Arborescence
+## Pages
 
-```
-index.html   # contenu et structure
-style.css    # thème (variables CSS en tête de fichier)
-script.js    # filtre des projets, copie de l'e-mail
-README.md
-```
+- `index.html` : accueil
+- `boutiques-2027.html` : offre pour les boutiques en ligne (rétractation en ligne, facturation électronique 2027)
+- `facturation-electronique.html` : mise en place de la facturation électronique
+- `services.html`, `a-propos.html`, `mentions-legales.html`, `404.html`
 
-## Personnaliser
+## Fichiers utiles
 
-1. **Liens des projets** : dans `index.html`, section `#projets`, vérifie chaque `href` de la forme
-   `https://github.com/calvinlechat/<nom-du-repo>` (slug à confirmer notamment pour « Générateur de Devis de Donjon » → `Generateur-Devis-Donjon`).
-2. **E-mail** : section `#contact`, remplace `contact@exemple.fr` à **deux endroits** (`href="mailto:…"` + texte, et `data-email` du bouton).
-3. **Couleurs** : variables `--gold`, `--cyan`, `--bg`, `--card` au début de `style.css`.
-4. **Textes** : modifie directement les balises de `index.html`.
-
-## Déployer sur GitHub Pages
-
-1. Pousse les fichiers à la racine de la branche `main` d'un dépôt (ex. `medjed` ou `calvinlechat.github.io`).
-2. Sur GitHub : **Settings → Pages → Build and deployment → Source : Deploy from a branch**, branche `main`, dossier `/ (root)`.
-3. Le site est publié sous `https://calvinlechat.github.io/<repo>/` (ou à la racine pour `calvinlechat.github.io`).
-
-Tous les chemins sont relatifs : le site fonctionne à la racine comme dans un sous-chemin.
+- `style.css` : thème « papier découpé égyptien » (variables de couleur en tête de fichier)
+- `og-*.png` : images d'aperçu (1200×630) quand on partage un lien
+- `favicon.svg`, `favicon-48.png`, `apple-touch-icon.png` : icônes
+- `robots.txt`, `sitemap.xml` : référencement
+- `fonts/` : Anton et Inter (licence SIL Open Font License 1.1)
 
 ## Tester en local
 
-Ouvre `index.html` dans le navigateur, ou : `python -m http.server` puis http://localhost:8000.
+`python -m http.server` à la racine, puis http://localhost:8000.

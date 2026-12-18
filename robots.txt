@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medjed.fr/sitemap.xml
